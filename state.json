@@ -1,5 +1,5 @@
 {
-"counter": 217,
+"counter": 218,
 "series": {
 "большаябелаяцапляозерокараколь": 1,
 "жаркентдунганскаямечетьсеверныеворотабар": 1,
@@ -193,7 +193,8 @@
 "казахстанилеалатаускийнацпаркдороганабао": 1,
 "лошадьесттраву": 1,
 "naziranildicharyn": 1,
-"republicsquareequestriansculptureatthein": 1
+"republicsquareequestriansculptureatthein": 1,
+"горасамовармаркакольскийгпз": 1
 },
 "used": [
 "commons-10096455",
@@ -278,6 +279,7 @@
 "commons-133243247",
 "commons-133334307",
 "commons-133398568",
+"commons-133786285",
 "commons-133876758",
 "commons-133876759",
 "commons-133876766",
@@ -557,6 +559,7 @@
 "openverse-914d8957-2e12-41eb-b64e-0f27ce161af7",
 "openverse-917ec2c1-e6e1-46f2-a120-79ffc6b2095a",
 "openverse-92745e4e-faf0-4345-b2d0-0807bc2a8404",
+"openverse-9b6d5716-0490-4280-923f-1aa9898e4a9f",
 "openverse-9ddb07ad-6045-4bc3-b4ee-ee8afd97aebf",
 "openverse-9fd3a668-948c-4720-9bf0-0151668f27e5",
 "openverse-a191aa24-0dc9-4e46-8e7f-69ac1956fd82",
@@ -580,6 +583,7 @@
 "openverse-c4c67f0b-3d4e-4a48-847a-840755b766fe",
 "openverse-c6dbbc46-9c83-4a61-adf8-fc8828633095",
 "openverse-c7eac830-5169-4223-83ff-40580f3abe07",
+"openverse-cafc333f-ba26-4de7-9ace-f42aca9ec16c",
 "openverse-cb922cb0-6014-467c-997e-ffb43b404ac1",
 "openverse-cc396c5c-23a4-483f-927b-53b561ee0e36",
 "openverse-ceff9885-1676-45cc-baa4-744fe08fc77a",
