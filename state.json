@@ -1,5 +1,5 @@
 {
-"counter": 219,
+"counter": 220,
 "series": {
 "большаябелаяцапляозерокараколь": 1,
 "жаркентдунганскаямечетьсеверныеворотабар": 1,
@@ -195,7 +195,8 @@
 "naziranildicharyn": 1,
 "republicsquareequestriansculptureatthein": 1,
 "горасамовармаркакольскийгпз": 1,
-"zhambylzhabaevssaddle": 1
+"zhambylzhabaevssaddle": 1,
+"astanalightmetro": 1
 },
 "used": [
 "commons-10096455",
@@ -409,6 +410,7 @@
 "commons-195682637",
 "commons-195683620",
 "commons-195692932",
+"commons-196559880",
 "commons-196574578",
 "commons-196575641",
 "commons-196575648",
@@ -534,6 +536,7 @@
 "openverse-5f15e26f-3201-4863-84a4-e2be5e67ba55",
 "openverse-644c4344-c76b-48d2-9d2d-fe62015916a0",
 "openverse-65b77c08-0222-4adc-85da-bc443d2e6048",
+"openverse-668ee1b4-796b-41d9-ae8c-5e40151b66a7",
 "openverse-6c2bc223-8f17-471f-8c72-f4b485c71869",
 "openverse-6c3b9e87-22ac-42f1-9dab-0ef24ff8af24",
 "openverse-6db31c78-d553-48f5-a3c5-33a3800d0ec7",
@@ -569,6 +572,7 @@
 "openverse-a191aa24-0dc9-4e46-8e7f-69ac1956fd82",
 "openverse-a1d864f5-8363-4dfc-8459-8d897a2d26f2",
 "openverse-a56475ed-6c3f-4ade-9632-091f0ef6c1d4",
+"openverse-a68e339a-48e9-4b9a-ad6a-61d75fd01bc3",
 "openverse-ae9f7562-caec-4f0e-91f0-af2bc39ff9bc",
 "openverse-aee45b37-9740-498b-ab36-b2f6f1f4590b",
 "openverse-b1b845cf-995c-460d-9657-e4b6eb0972c6",
