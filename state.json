@@ -1,5 +1,5 @@
 {
-"counter": 220,
+"counter": 221,
 "series": {
 "большаябелаяцапляозерокараколь": 1,
 "жаркентдунганскаямечетьсеверныеворотабар": 1,
@@ -196,7 +196,8 @@
 "republicsquareequestriansculptureatthein": 1,
 "горасамовармаркакольскийгпз": 1,
 "zhambylzhabaevssaddle": 1,
-"astanalightmetro": 1
+"astanalightmetro": 1,
+"розовыескворцыурочищебозжыра": 1
 },
 "used": [
 "commons-10096455",
@@ -400,6 +401,7 @@
 "commons-195437986",
 "commons-195439476",
 "commons-195439478",
+"commons-195442446",
 "commons-195504245",
 "commons-195514560",
 "commons-195516573",
@@ -599,6 +601,7 @@
 "openverse-d4d4a665-fbca-43e6-aaf8-040cbf5dd1ab",
 "openverse-d546174a-617e-40d0-9325-67341e311dde",
 "openverse-d55eb722-8367-4867-bb7c-989e801347fc",
+"openverse-d619943c-4222-4195-b420-3814ba5b0fc1",
 "openverse-d6b7804e-b3b0-4be4-be87-dd9812177dd8",
 "openverse-d724c029-c4f2-4b41-a82e-ae7cd3cc4087",
 "openverse-d8d275f8-475e-4413-802e-80dbd7bc1227",
