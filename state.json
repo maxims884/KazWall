@@ -1,5 +1,5 @@
 {
-"counter": 227,
+"counter": 228,
 "series": {
 "большаябелаяцапляозерокараколь": 1,
 "жаркентдунганскаямечетьсеверныеворотабар": 1,
@@ -202,7 +202,8 @@
 "алматывознесенскийсоборсандрикиколокольн": 1,
 "алматынаурызнаплощадиабая": 1,
 "ущельерядомсводопадомбурханбулак": 1,
-"мангистаускаяобластьстепнойорёл": 1
+"мангистаускаяобластьстепнойорёл": 1,
+"kazakhstanaltay": 1
 },
 "used": [
 "commons-10096455",
@@ -463,6 +464,7 @@
 "commons-57763050",
 "commons-57843858",
 "commons-58156988",
+"commons-5858440",
 "commons-67990123",
 "commons-67990219",
 "commons-67990222",
@@ -637,11 +639,13 @@
 "openverse-e9855f3c-80b8-4cc9-9aaa-da4ad6321e0d",
 "openverse-ea938661-5c9a-4355-8260-772be2af512d",
 "openverse-efb856cc-eeab-40f5-b792-ad2d4d5ecfdc",
+"openverse-f0c18a11-ad6a-426c-a2ac-dcfa059678a9",
 "openverse-f3245323-fd0f-4927-bbdc-7d20b258ff48",
 "openverse-f3270c20-95e3-480f-b92d-737816dd33ae",
 "openverse-f3a2a0c5-ba41-4e25-a74e-8bf26067be12",
 "openverse-f5723fbb-6230-4132-918c-6af6d8c9072b",
 "openverse-f684e493-d091-4adc-b392-79eaf522d652",
-"openverse-fa5fb17c-8b63-44f5-8eb5-4ebed8e1a43c"
+"openverse-fa5fb17c-8b63-44f5-8eb5-4ebed8e1a43c",
+"openverse-fe4564c0-3529-4e3c-b88c-3f49803a4131"
 ]
 }
