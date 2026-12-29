@@ -1,5 +1,5 @@
 {
-"counter": 215,
+"counter": 216,
 "series": {
 "видсгорнолыжногокомплексаамирсой": 2,
 "узбекистанташкентботсадлотосорехоносныйц": 1,
@@ -195,7 +195,8 @@
 "узбекистанрынокчорсуинжир": 1,
 "горныйрельфнакоксуйскомхребте": 1,
 "samarkand": 1,
-"surkhannaturereserveaboveclouds": 1
+"surkhannaturereserveaboveclouds": 1,
+"kalanminaret": 1
 },
 "used": [
 "commons-130633650",
@@ -234,6 +235,7 @@
 "commons-142041356",
 "commons-142128142",
 "commons-142165493",
+"commons-142165850",
 "commons-142196524",
 "commons-142419162",
 "commons-142419498",
@@ -538,6 +540,7 @@
 "openverse-a191aa24-0dc9-4e46-8e7f-69ac1956fd82",
 "openverse-a1d864f5-8363-4dfc-8459-8d897a2d26f2",
 "openverse-a56475ed-6c3f-4ade-9632-091f0ef6c1d4",
+"openverse-a68e339a-48e9-4b9a-ad6a-61d75fd01bc3",
 "openverse-aa059015-4183-476c-8a67-a98dd8f4bb28",
 "openverse-ae9f7562-caec-4f0e-91f0-af2bc39ff9bc",
 "openverse-aeb2ae04-914b-40c2-9991-d7a426247737",
@@ -553,6 +556,7 @@
 "openverse-c0ec7602-4a9a-48f5-a340-d8e81883a6f9",
 "openverse-c2424c86-4a10-4c92-b469-6caac933f7d8",
 "openverse-c3fb577f-5222-47bd-bc70-9973ef5adbef",
+"openverse-c4b141c8-54f5-48a6-a327-e846155b7ed6",
 "openverse-c7eac830-5169-4223-83ff-40580f3abe07",
 "openverse-ca5fe0ef-c0ef-4fba-8f30-56433501c3ec",
 "openverse-caedf004-837a-43cb-8883-1e38e83ce542",
