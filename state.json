@@ -1,5 +1,5 @@
 {
-"counter": 235,
+"counter": 236,
 "series": {
 "большаябелаяцапляозерокараколь": 1,
 "жаркентдунганскаямечетьсеверныеворотабар": 1,
@@ -210,7 +210,8 @@
 "kazakhshangrak": 1,
 "наурызбайскийрайоналматыkazakhstanpanora": 1,
 "чайкаозерная": 1,
-"большоеалматинскоеозеровнацпаркеилеалата": 1
+"большоеалматинскоеозеровнацпаркеилеалата": 1,
+"talantowers": 1
 },
 "used": [
 "commons-10096455",
@@ -219,6 +220,7 @@
 "commons-109525510",
 "commons-112010463",
 "commons-114982176",
+"commons-118254218",
 "commons-118254219",
 "commons-1187328",
 "commons-119323363",
@@ -575,6 +577,7 @@
 "openverse-31760340-729d-4feb-829f-eeb0c7c6f7a0",
 "openverse-3272fa42-dc47-4424-b649-bd1eb5e1760d",
 "openverse-32ffe18f-92b8-4cc0-9a15-25e3ab5e040b",
+"openverse-3320b21c-d1ee-4fda-b38b-0fdd10518563",
 "openverse-36847d5e-532a-49cd-94b6-1036e6f0efca",
 "openverse-37eee454-512c-4bf0-8823-bafae14f94f8",
 "openverse-3e7710af-b65b-4a4d-a0a2-482a081738b2",
